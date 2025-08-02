@@ -1,0 +1,45 @@
+{
+  "folders": [
+    {
+      "name": "🍦 Samy El Heladero",
+      "path": "."
+    },
+    {
+      "name": "📦 Backend",
+      "path": "./backend"
+    },
+    {
+      "name": "⚛️ Frontend", 
+      "path": "./frontend"
+    }
+  ],
+  "settings": {
+    "typescript.preferences.quoteStyle": "single",
+    "javascript.preferences.quoteStyle": "single",
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit"
+    },
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/build": true,
+      "**/dist": true,
+      "**/.env": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/build": true,
+      "**/dist": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-vscode.vscode-json",
+      "bradlc.vscode-tailwindcss",
+      "esbenp.prettier-vscode",
+      "ms-vscode.vscode-typescript-next",
+      "formulahendry.auto-rename-tag",
+      "christian-kohler.path-intellisense",
+      "ms-vscode.vscode-eslint"
+    ]
+  }
+}
